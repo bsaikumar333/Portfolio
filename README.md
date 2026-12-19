@@ -1,4 +1,4 @@
-# 3D Antigravity Portfolio
+# 3D Portfolio
 
 A high-end, interactive 3D web developer portfolio built with React, React Three Fiber, and Framer Motion. This project features a sophisticated "antigravity" theme with a smooth, premium user experience.
 
