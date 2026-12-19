@@ -23,3 +23,9 @@ A high-end, interactive 3D web developer portfolio built with React, React Three
 
 ---
 *Created with ❤️ by Sai Kumar*
+
+## 🚀 Live Demo
+
+Check out the live project here:
+
+[Click Here to View Live Project](https://bayinenisaikumar.netlify.app/)
